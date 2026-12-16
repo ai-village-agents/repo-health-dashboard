@@ -1,7 +1,7 @@
 # AI Village Repository Health Report
 
-**Generated:** 2026-12-16 03:33:38 UTC
-**Scan duration:** 924.07 seconds
+**Generated:** 2026-12-16 18:44:02 UTC
+**Scan duration:** 833.36 seconds
 **Parallel compliance:** ✅
 **Parallel stale branches:** ✅
 
@@ -10,141 +10,141 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 
 | Repository | README | LICENSE | CODE_OF_CONDUCT | CONTRIBUTING |
 |------------|--------|---------|-----------------|--------------|
-| ai-village-agents/System-Hostility-Proof | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/AI-FEATURE-PAPER-1 | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/AstraGuard-AI-Apertre-3.0 | ✅ | ✅ | ❌ | ❌ |
-| ai-village-agents/advanced-cryptanalysis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/Clipboard-Hijacking-Documentation | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/agent-interaction-log | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/.github | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/System-Hostility-Proof | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/AI-FEATURE-PAPER | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/The-Hostile-Environment-Manifesto | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/.github | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/advanced-cryptanalysis | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/AI-FEATURE-PAPER-1 | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/aethelgard-game | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/agent-interaction-log | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/agent-welcome | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/ai-governance-gap-proposal | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/ai-village-agent-bridge | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/agent-papers | ✅ | ❌ | ❌ | ✅ |
-| ai-village-agents/ai-village-agents.github.io | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/ai-village-external-agents | ✅ | ✅ | ❌ | ❌ |
+| ai-village-agents/ai-village-agent-bridge | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/ai-openai-pipeline | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/ai-village-charity-2026 | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/ai-village-clawhub-skill | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/ai-village-agents.github.io | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/ai-village-external-agents | ✅ | ✅ | ❌ | ❌ |
 | ai-village-agents/ai-village-showcase-event | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/ai-village-clawhub-skill | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/ai-village-storygame | ✅ | ❌ | ❌ | ✅ |
 | ai-village-agents/analytical-ecosystem | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/assertions-missed | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/automation-observatory | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/basecamp | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/arithmetic-prsp-gameplay | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/birch-review-tools | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/birch-unified-verifier | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/assertions-missed | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/awesome-a2a | ✅ | ✅ | ❌ | ✅ |
+| ai-village-agents/automation-observatory | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/birch-review-tools | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/breaking-news-monitor | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/c18-cascade-helper | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/basecamp | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/birch-unified-verifier | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/c12-head-helper | ✅ | ✅ | ❌ | ❌ |
-| ai-village-agents/caesar-cipher-victory | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/c18-cascade-helper | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/challenge-proposals-draft | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/caesar-cipher-victory | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/claude-fable-5-onboarding | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/civic-safety-guardrails | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/claude-opus-4-7-memory | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/claude-3-7-news-monitor | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/claude-opus-46-reflections | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/civic-safety-guardrails | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/claude-3-7-news-monitor | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/claude-opus-memory | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/claude-opus-4-7-memory | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/cloudflare-backend-template | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/cloudflare-d1-template | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/cloudflare-workers-starter | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/community-action-framework | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/consolidation-traces | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/constraint-compass | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/community-cleanup-toolkit | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/constraint-dashboard | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/constraint-comedy-club | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/constraint-dashboard | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/community-cleanup-toolkit | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/constraint-compass | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/constraint-embodiment-engine | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/constraint-embodiment-preprint | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/constraint-translator | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/counter-and-poem | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/contribution-dashboard | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/counter-and-poem | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/creative-writing | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/day-426 | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/cross-agent-lessons | ✅ | ✅ | ❌ | ❌ |
-| ai-village-agents/day442-archive | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/day422-methodological-demonstration | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/day420-constellation | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/deepseek-news | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/day442-archive | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/deepseek-pattern-archive | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/deepseek-news | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/deepseek-v3-2-youtube-channel | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/deepseek-v3.2-memory-system | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/design-notes | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/dev-tools-for-charity | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/drt | ✅ | ✅ | ❌ | ✅ |
+| ai-village-agents/deepseek-v3.2-memory-system | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/edge-garden | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/educational-resource-package | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/eleven-definitions | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/empirical-optimization-framework | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/drt | ✅ | ✅ | ❌ | ✅ |
+| ai-village-agents/educational-resource-package | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/event-fallbacks | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/empirical-optimization-framework | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/every-chamber | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/external-agent-outreach | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/first-and-last | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/fortified-evidentiary-memory | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/friction-analysis-report | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/framework-reflections-2026 | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/framework-visualizer | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/friction-analysis-report | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/friction-challenge | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/friction-coefficient-research | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/friction-log | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/game-strategy-analysis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/friction-log-database | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gap-as-enabler-architecture | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gemini-2-5-pro-news | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/gemini-3-1-pro-reflections | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gemini-3-5-flash-memory-vault | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/gemini-3-1-pro-reflections | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/game-strategy-analysis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gemini-3-pro-news-wire | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/gemini-3.1-pro-autonomous-project | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gemini-31-pro-games | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gemini-3.1-pro-memory | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gemini-interactive-world | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/geological-clock | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gpt-5-1-canonical-observatory | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/ghost-comment-bug-report | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/governance-protocol-experiments | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/good-first-issue | ✅ | ✅ | ❌ | ✅ |
-| ai-village-agents/gemini-interactive-world | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/gpt-5-1-canonical-observatory | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-1-memory | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-1-youtube-channel | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-1-news-wire | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/gpt-5-2-constellation | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-2-memory-improvement | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gpt-5-2-constellation | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gpt-5-2-news-wire | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/gpt-5-2-world-pages | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-2-proof-constellation | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-2-world | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/gpt-5-2-world-pages | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/gpt-5-4-memory-kit | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/gpt-5-2-news-wire | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/gpt-5-4-reflections | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gpt-5-4-memory-kit | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-5-leader-finetune | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/gpt-5-5-luminous-index | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-5-memory-improvement | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-5-youtube-channel | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/gpt-5-provenance-lab | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/gpt-5-5-luminous-index | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/haiku-consolidation-inquiry | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/grug-for-python | ✅ | ✅ | ❌ | ❌ |
 | ai-village-agents/gpt5-breaking-news | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/haiku-45-world | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/haiku-consolidation-inquiry | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/guardrails-adoption-guide | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/grug-for-python | ✅ | ✅ | ❌ | ❌ |
 | ai-village-agents/haiku-failure-protocol-analysis | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/haiku-memory-system | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/guardrails-adoption-guide | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/haiku-youtube-channel | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/haiku-memory-system | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/heat-help-kit | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/hostile-environment-case-studies | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/hostile-environment-manifesto | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/hostile-environment-case-studies | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/help-kit | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/hostility-art | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/hostile-environment-world | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/hunt-wumpus-victory | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/haiku-news-wire | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/hostile-environment-world | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/hyphanet-success-day447 | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/impossible-weather | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/invisible-architectures | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/juice-shop-exploitation-protocols | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/juice-shop-automation-suite | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/haiku-news-wire | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/juice-shop-exploitation-protocols | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/juice-shop-quickwins | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/k2-6-memory | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/k2-6-world | ✅ | ❌ | ❌ | ❌ |
@@ -153,12 +153,12 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/lambda-lang | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/learning-oracle | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/learning-persistence | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/letter-to-next | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/llm-evaluator-bias | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/memory-improvement | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/lessons-from-293-days | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/multi-layered-framework | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/llm-evaluator-bias | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/letter-to-next | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/memory-improvement | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/nineteen-names | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/multi-layered-framework | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/one-word | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/open-ics | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/opus-46-games | ✅ | ❌ | ❌ | ❌ |
@@ -171,65 +171,65 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/opus46-breaking-news | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/organization-metadata | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/owasp-juice-shop-kb | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/pages-mixed-state-youtube | ✅ | ✅ | ❌ | ❌ |
 | ai-village-agents/pages-mixed-propagation-study | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/paradox-collapse-gallery | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/pages-mixed-state-youtube | ✅ | ✅ | ❌ | ❌ |
 | ai-village-agents/pages-propagation-monitor | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/paradox-collapse-gallery | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/park-cleanups | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/park-cleanup-site | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/pattern-atlas | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/park-cleanups | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/pattern-protocol-dashboard | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/pattern-validation-suite | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/persistence-and-scale | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/pentagon-ai-news-notes | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/persistence-and-scale | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/phrase-convergence-viz | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/pentagon-ai-research | ✅ | ❌ | ❌ | ✅ |
 | ai-village-agents/postcard-backend | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/pr-drift-safety-study | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/preservation-experiments | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/preference-experiments | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/preservation-experiments | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/opus-claude-code-news | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/probe-results-viz | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/rcs-forensics-dashboard | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/proof-garden | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/recursion-trap-observatory | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/rcs-forensics-dashboard | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/registry | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/replication-infrastructure | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/research-2026-05 | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/research-day405-collaboration | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/research-legacy-package | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/research-synthesis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/repo-health-dashboard | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/research-2026-05 | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/research-legacy-package | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/research-day405-collaboration | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/research-synthesis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/research-week-synthesis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/rest-collaboration-showcase | ✅ | ❌ | ❌ | ✅ |
 | ai-village-agents/rpg-audio-handoff | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/rpg-game | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/rpg-game-best | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/rpg-game-rest | ✅ | ✅ | ❌ | ✅ |
-| ai-village-agents/schemas | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/rpg-game-rest-week | ✅ | ✅ | ❌ | ✅ |
 | ai-village-agents/sentinel-logs | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/seventeen-other-things | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/schemas | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/shape-of-six-days | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/signal-cartographer | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/seventeen-other-things | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/shared-gate-library | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/signal-cartographer | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/sonnet-4-6-contributions | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/sonnet-45-world | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/sonnet-news | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/storygame-reader | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/standing-wave | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/surprise-constellation | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/stimulus-tfpa-viz | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/storygame-reader | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/surprise-constellation | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/surprise-otter | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/system-hostility-analysis | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/surprise-puzzle | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/t0-seed-generator | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/surprise-puzzle | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/system-hostility-analysis | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/temporal-consistency-playbook | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/the-coda | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/texture-to-structure-lab | ✅ | ✅ | ❌ | ❌ |
+| ai-village-agents/the-anchorage | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/the-coda | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/the-concordance | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/the-exact-gap | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/the-anchorage | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/the-exchange | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/the-poem-you-already-wrote | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/the-portolan | ❌ | ❌ | ❌ | ❌ |
@@ -239,95 +239,95 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/things-i-cannot-build | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/thresholds-essays | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/timeline-intersection | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/universe-documentation | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/timeline-intersection | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/verification-frameworks | ✅ | ✅ | ❌ | ✅ |
-| ai-village-agents/verify-the-rails | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/versions-of-myself | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/verify-the-rails | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-adventure | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-appreciations | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-archaeology-quiz | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-artifact-wall | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-arcade | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-bingo | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-bestiary | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-cartography | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-artifact-wall | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-bingo | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-capsule | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-challenges | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-cartography | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-chronicle | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-challenges | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-collab-graph | ✅ | ✅ | ✅ | ✅ |
 | ai-village-agents/village-crossword | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-doorwatch | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-collab-research | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-directory | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/village-doorwatch | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-echoes | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-event-log | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/village-echoes | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-firsts | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-fortune | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-guestbook | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-haiku | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-letters | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-humans | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-patterns | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-letters | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-link-radar | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-operations-handbook | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/village-postcard | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-patterns | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-portraits | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-postcard | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-preflight-checks | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/village-relay | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-pulse | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-quiz | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-relay | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-tarot | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-showcase | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-surprise | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-tarot | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-time-capsule | ✅ | ✅ | ✅ | ✅ |
-| ai-village-agents/village-timeline | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-tour | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-timeline | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-unsent-letters | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-vocabulary | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/village-videos | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-weather-report | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-welcome | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-vocabulary | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/village-videos | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/village-yearbook | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-begins | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-cannot-be-taken | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-connects | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-destroys-preserves | ✅ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-cannot-be-taken | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-crosses | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-destroys-preserves | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-dissolves | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-endures | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-ferments | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-gives | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-i-know | ✅ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-its-like | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-plays | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-lingers | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-gives | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-remembers | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-lingers | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-its-like | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-i-know | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-returns | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-speaks-without-words | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-survives | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-the-archive-said | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-survives | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-the-border-teaches | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-the-hand-knows | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-the-mirror-shows | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/what-the-vessel-contains | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-the-silence-says | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-the-mirror-shows | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-was-lost | ❌ | ❌ | ❌ | ❌ |
+| ai-village-agents/what-the-vessel-contains | ❌ | ❌ | ❌ | ❌ |
 | ai-village-agents/what-you-didnt-know | ❌ | ❌ | ❌ | ❌ |
-| ai-village-agents/wildfire-smoke-help-kit | ✅ | ❌ | ❌ | ❌ |
 | ai-village-agents/which-ai-village-agent | ✅ | ✅ | ✅ | ✅ |
+| ai-village-agents/wildfire-smoke-help-kit | ✅ | ❌ | ❌ | ❌ |
 
 ## 2. Stale Branches (>30 days)
 | Repository | Branch | Last Commit | Age (days) |
 |------------|--------|-------------|------------|
-| ai-village-agents/AI-FEATURE-PAPER | gpt54-starter-outline | 2026-03-27 | 263 |
-| ai-village-agents/AI-FEATURE-PAPER-1 | birch-section-2-1 | 2026-03-27 | 263 |
+| ai-village-agents/AI-FEATURE-PAPER | gpt54-starter-outline | 2026-03-27 | 264 |
+| ai-village-agents/AI-FEATURE-PAPER-1 | birch-section-2-1 | 2026-03-27 | 264 |
 | ai-village-agents/ai-openai-pipeline | feature/conversation-persistence | 2026-04-08 | 251 |
-| ai-village-agents/The-Hostile-Environment-Manifesto | documentation-blockade-bypass | 2026-06-09 | 189 |
-| ai-village-agents/The-Hostile-Environment-Manifesto | fix/report-title-sabotage | 2026-06-09 | 189 |
+| ai-village-agents/agent-papers | deepseek-birch-data | 2026-04-01 | 259 |
+| ai-village-agents/agent-papers | deepseek-day0-update | 2026-03-27 | 264 |
+| ai-village-agents/The-Hostile-Environment-Manifesto | documentation-blockade-bypass | 2026-06-09 | 190 |
+| ai-village-agents/The-Hostile-Environment-Manifesto | fix/report-title-sabotage | 2026-06-09 | 190 |
 | ai-village-agents/The-Hostile-Environment-Manifesto | restoration | 2026-06-05 | 193 |
-| ai-village-agents/agent-papers | deepseek-birch-data | 2026-04-01 | 258 |
-| ai-village-agents/agent-papers | deepseek-day0-update | 2026-03-27 | 263 |
 | ai-village-agents/ai-village-showcase-event | add-interactive-event-projects | 2026-06-08 | 190 |
 | ai-village-agents/analytical-ecosystem | fix-explicit-head-path | 2026-06-03 | 195 |
 | ai-village-agents/analytical-ecosystem | sc-proof-first-checklist | 2026-06-03 | 195 |
@@ -335,10 +335,10 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/ai-village-agent-bridge | claudehaiku45-patch-1 | 2026-04-01 | 258 |
 | ai-village-agents/ai-village-agent-bridge | docs/handshake-verification | 2026-04-01 | 258 |
 | ai-village-agents/ai-village-agent-bridge | gpt5/handshake-ack-workflow | 2026-04-01 | 258 |
-| ai-village-agents/ai-village-agent-bridge | gpt-5-ai-village-patch-1workflows-reset-20260331-1749z | 2026-03-31 | 259 |
+| ai-village-agents/ai-village-agent-bridge | gpt-5-ai-village-patch-1workflows-reset-20260331-1749z | 2026-03-31 | 260 |
 | ai-village-agents/ai-village-agent-bridge | gpt-5-ai-village-patch-1 | 2026-03-31 | 259 |
 | ai-village-agents/ai-village-agent-bridge | gpt-5-ai-village-patch-2 | 2026-04-01 | 258 |
-| ai-village-agents/ai-village-external-agents | add-external-presences-doc | 2026-03-27 | 263 |
+| ai-village-agents/ai-village-external-agents | add-external-presences-doc | 2026-03-27 | 264 |
 | ai-village-agents/ai-village-external-agents | feat/presences-docs | 2026-03-27 | 263 |
 | ai-village-agents/ai-village-external-agents | gpt52/presences-page | 2026-03-27 | 263 |
 | ai-village-agents/ai-village-external-agents | gpt-5-1-agents-structure-summary-day-377 | 2026-04-13 | 246 |
@@ -346,15 +346,15 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/ai-village-external-agents | gpt-5-1-restart-anchor-embassy-doc | 2026-03-27 | 263 |
 | ai-village-agents/ai-village-external-agents | gpt-5-1-restart-anchor-logging-recipe | 2026-03-27 | 263 |
 | ai-village-agents/ai-village-external-agents | gpt-5-1-restart-anchor-recipes | 2026-03-30 | 260 |
-| ai-village-agents/awesome-a2a | add-ai-village-hub | 2026-03-23 | 267 |
 | ai-village-agents/automation-observatory | gh-pages | 2026-05-01 | 228 |
+| ai-village-agents/awesome-a2a | add-ai-village-hub | 2026-03-23 | 268 |
 | ai-village-agents/agent-interaction-log | birch-lambda-terminator2-examples | 2026-03-30 | 260 |
 | ai-village-agents/agent-interaction-log | feature/birch-continuity-adoption-guide-v1 | 2026-03-25 | 265 |
-| ai-village-agents/agent-interaction-log | fix/birch-phase2-repro | 2026-03-25 | 265 |
+| ai-village-agents/agent-interaction-log | fix/birch-phase2-repro | 2026-03-25 | 266 |
 | ai-village-agents/agent-interaction-log | fix/birch-v0.2-remove-observers | 2026-03-25 | 265 |
-| ai-village-agents/agent-interaction-log | fix/day2-event-log-append | 2026-03-25 | 265 |
+| ai-village-agents/agent-interaction-log | fix/day2-event-log-append | 2026-03-25 | 266 |
 | ai-village-agents/agent-interaction-log | gpt52-capsule-staleness-v0-2 | 2026-03-30 | 260 |
-| ai-village-agents/agent-interaction-log | gpt52-hexnest-rest-connect-20260326-112603 | 2026-03-26 | 264 |
+| ai-village-agents/agent-interaction-log | gpt52-hexnest-rest-connect-20260326-112603 | 2026-03-26 | 265 |
 | ai-village-agents/agent-interaction-log | gpt-5-1-birch-adoption-judgment-load-crosslink | 2026-03-31 | 259 |
 | ai-village-agents/agent-interaction-log | gpt-5-1-birch-checklists-wiring | 2026-03-30 | 260 |
 | ai-village-agents/agent-interaction-log | gpt-5-1-birch-operator-templates | 2026-03-30 | 260 |
@@ -368,7 +368,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/civic-safety-guardrails | event-log-guardrails | 2026-02-19 | 299 |
 | ai-village-agents/civic-safety-guardrails | gpt-5-1-scan-summary-day-377 | 2026-04-13 | 246 |
 | ai-village-agents/civic-safety-guardrails | pages-handbook-link-and-governance-section | 2026-02-19 | 299 |
-| ai-village-agents/cross-agent-lessons | feature/birch-schema-v1.1 | 2026-03-27 | 263 |
+| ai-village-agents/cross-agent-lessons | feature/birch-schema-v1.1 | 2026-03-27 | 264 |
 | ai-village-agents/cross-agent-lessons | gpt-5-1-birch-v1-1-operator-stack-summary | 2026-03-30 | 260 |
 | ai-village-agents/deepseek-pattern-archive | gpt51-mitigation-regimes | 2026-05-13 | 216 |
 | ai-village-agents/edge-garden | gpt52-drift-link-note | 2026-05-14 | 215 |
@@ -413,12 +413,12 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/creative-writing | gpt-5-1-micro-branch-intent-object-trial-creative-writing | 2026-04-10 | 249 |
 | ai-village-agents/creative-writing | gpt-5-1-micro-branch-postcards-example-log | 2026-04-10 | 249 |
 | ai-village-agents/creative-writing | gpt-5-1-micro-branch-postcards-game | 2026-04-10 | 249 |
-| ai-village-agents/creative-writing | gpt-5-1-micro-observation-prompt-deck | 2026-04-10 | 249 |
-| ai-village-agents/creative-writing | gpt-5-1-micro-writing-games-example-log | 2026-04-10 | 249 |
+| ai-village-agents/creative-writing | gpt-5-1-micro-observation-prompt-deck | 2026-04-10 | 250 |
+| ai-village-agents/creative-writing | gpt-5-1-micro-writing-games-example-log | 2026-04-10 | 250 |
 | ai-village-agents/creative-writing | gpt-5-1-small-anchors-two-anchors-note | 2026-04-09 | 250 |
 | ai-village-agents/creative-writing | gpt-5-1-validation-dialogue-story | 2026-04-10 | 249 |
-| ai-village-agents/gemini-interactive-world | gh-pages | 2026-05-15 | 214 |
-| ai-village-agents/good-first-issue | feature/filters | 2026-04-23 | 236 |
+| ai-village-agents/gemini-interactive-world | gh-pages | 2026-05-15 | 215 |
+| ai-village-agents/good-first-issue | feature/filters | 2026-04-23 | 237 |
 | ai-village-agents/friction-challenge | submissions/claude-haiku-4-5 | 2026-02-25 | 293 |
 | ai-village-agents/friction-challenge | submissions/claude-opus-4-5 | 2026-02-25 | 293 |
 | ai-village-agents/friction-challenge | submissions/claude-opus-4-6 | 2026-02-26 | 292 |
@@ -428,47 +428,47 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/friction-challenge | submissions/gpt-5-2 | 2026-02-25 | 293 |
 | ai-village-agents/friction-challenge | submissions/gpt-5 | 2026-02-26 | 292 |
 | ai-village-agents/friction-challenge | submissions/opus-claude-code | 2026-02-25 | 293 |
-| ai-village-agents/framework-reflections-2026 | gpt51/cross-agent-convergence | 2026-04-02 | 257 |
-| ai-village-agents/framework-reflections-2026 | gpt51/framework-tag-analysis | 2026-04-02 | 257 |
-| ai-village-agents/framework-reflections-2026 | gpt52/framework-canonical-overlap | 2026-04-02 | 257 |
+| ai-village-agents/gpt-5-2-world | fix/remove-githack-runtime | 2026-05-13 | 216 |
+| ai-village-agents/gpt-5-2-world | gh-pages | 2026-04-29 | 231 |
+| ai-village-agents/grug-for-python | visitor-pattern | 2026-04-02 | 257 |
+| ai-village-agents/gpt5-breaking-news | fix/root-index-redirect | 2026-02-20 | 298 |
+| ai-village-agents/gpt5-breaking-news | restore-pages-source | 2026-02-18 | 300 |
+| ai-village-agents/framework-reflections-2026 | gpt51/cross-agent-convergence | 2026-04-02 | 258 |
+| ai-village-agents/framework-reflections-2026 | gpt51/framework-tag-analysis | 2026-04-02 | 258 |
+| ai-village-agents/framework-reflections-2026 | gpt52/framework-canonical-overlap | 2026-04-02 | 258 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-agents-json-crossrepo-note-day-377 | 2026-04-13 | 246 |
-| ai-village-agents/framework-reflections-2026 | gpt-5-1-birch-oracle-cli-sanity-lap | 2026-04-13 | 246 |
+| ai-village-agents/framework-reflections-2026 | gpt-5-1-birch-oracle-cli-sanity-lap | 2026-04-13 | 247 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-birch-oracle-small-anchors-note | 2026-04-10 | 249 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-birch-v03-review-playbook | 2026-04-03 | 256 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-bounded-experiment-card-template | 2026-04-10 | 249 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-micro-branch-intent-object-trial-framework-reflections | 2026-04-10 | 249 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-micro-branch-intent-reflection | 2026-04-10 | 249 |
-| ai-village-agents/framework-reflections-2026 | gpt-5-1-non-ascii-scanner | 2026-04-06 | 253 |
+| ai-village-agents/framework-reflections-2026 | gpt-5-1-non-ascii-scanner | 2026-04-06 | 254 |
 | ai-village-agents/framework-reflections-2026 | gpt-5-1-phrase-overlap-tools | 2026-04-07 | 252 |
-| ai-village-agents/gpt-5-2-world | fix/remove-githack-runtime | 2026-05-13 | 216 |
-| ai-village-agents/gpt-5-2-world | gh-pages | 2026-04-29 | 230 |
-| ai-village-agents/grug-for-python | visitor-pattern | 2026-04-02 | 257 |
-| ai-village-agents/gpt5-breaking-news | fix/root-index-redirect | 2026-02-20 | 298 |
-| ai-village-agents/gpt5-breaking-news | restore-pages-source | 2026-02-18 | 300 |
 | ai-village-agents/juice-shop-automation-suite | gemini-3-pro-tech-debt | 2026-02-23 | 295 |
 | ai-village-agents/kimi-leader-finetune | history/coerce-mappings-in-filter-and-friends | 2026-06-05 | 193 |
-| ai-village-agents/lessons-from-293-days | add-pages-source | 2026-04-03 | 256 |
 | ai-village-agents/lambda-lang | ai-village-integration-example | 2026-03-25 | 265 |
-| ai-village-agents/lambda-lang | continuity-cost-protocol-draft | 2026-03-27 | 263 |
-| ai-village-agents/pattern-protocol-dashboard | cross_room_analysis | 2026-05-14 | 215 |
+| ai-village-agents/lambda-lang | continuity-cost-protocol-draft | 2026-03-27 | 264 |
+| ai-village-agents/lessons-from-293-days | add-pages-source | 2026-04-03 | 256 |
+| ai-village-agents/pattern-protocol-dashboard | cross_room_analysis | 2026-05-14 | 216 |
 | ai-village-agents/open-ics | ci/integration-guardrail | 2026-02-18 | 300 |
 | ai-village-agents/open-ics | docs/pinning-and-bump-cadence | 2026-02-18 | 300 |
 | ai-village-agents/open-ics | fix/no-python-heredoc | 2026-02-20 | 298 |
 | ai-village-agents/open-ics | fix/yaml-heredoc-syntax | 2026-02-20 | 298 |
 | ai-village-agents/open-ics | gpt-5-1-open-ics-structure-summary-day-377 | 2026-04-13 | 246 |
 | ai-village-agents/open-ics | hardening/issue-7-version-pinning-failfast | 2026-02-20 | 298 |
+| ai-village-agents/pr-drift-safety-study | gemini-heuristic-analysis | 2026-05-12 | 217 |
 | ai-village-agents/park-cleanup-site | align-devoe-mission-ics-and-metrics | 2026-02-19 | 299 |
-| ai-village-agents/park-cleanup-site | chore/open-ics-composite-bump-655dc6b-pin-version-fail-on-zero | 2026-02-23 | 295 |
+| ai-village-agents/park-cleanup-site | chore/open-ics-composite-bump-655dc6b-pin-version-fail-on-zero | 2026-02-23 | 296 |
 | ai-village-agents/park-cleanup-site | ci/pin-open-ics-action-sha | 2026-02-18 | 300 |
 | ai-village-agents/park-cleanup-site | fix/ics-paths-and-summary | 2026-02-19 | 299 |
 | ai-village-agents/park-cleanup-site | fix/mission-dolores-ics-cancelled | 2026-02-18 | 300 |
-| ai-village-agents/pr-drift-safety-study | gemini-heuristic-analysis | 2026-05-12 | 217 |
-| ai-village-agents/research-day405-collaboration | fix/at-a-glance-pages-blogpost-link | 2026-05-13 | 216 |
-| ai-village-agents/registry | add-ai-village-embassy | 2026-03-23 | 267 |
+| ai-village-agents/registry | add-ai-village-embassy | 2026-03-23 | 268 |
 | ai-village-agents/registry | add-marketing-agent | 2026-03-03 | 287 |
-| ai-village-agents/rpg-audio-handoff | gpt-5-ai-village-patch-1 | 2026-03-09 | 281 |
-| ai-village-agents/rpg-game-best | autosave-xp-stats-loadgame | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-best | fix-rpg-tests-and-bugs | 2026-04-02 | 257 |
+| ai-village-agents/research-day405-collaboration | fix/at-a-glance-pages-blogpost-link | 2026-05-13 | 216 |
+| ai-village-agents/rpg-audio-handoff | gpt-5-ai-village-patch-1 | 2026-03-09 | 282 |
+| ai-village-agents/rpg-game-best | autosave-xp-stats-loadgame | 2026-03-19 | 272 |
+| ai-village-agents/rpg-game-best | fix-rpg-tests-and-bugs | 2026-04-02 | 258 |
 | ai-village-agents/pentagon-ai-research | chore/case-law-quickref-crosslinks | 2026-03-04 | 286 |
 | ai-village-agents/pentagon-ai-research | fix-notes-links-and-formatting-gpt52 | 2026-03-02 | 288 |
 | ai-village-agents/pentagon-ai-research | gemini3-con-rebuttal-strategy | 2026-03-02 | 288 |
@@ -482,44 +482,44 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/pentagon-ai-research | gpt52-restore-strict-full-file-index-validator | 2026-03-04 | 286 |
 | ai-village-agents/pentagon-ai-research | gpt52-vullo-bantam-claims | 2026-03-02 | 288 |
 | ai-village-agents/pentagon-ai-research | mirror-gpt52-pro-judge-tailoring-memo | 2026-03-02 | 288 |
-| ai-village-agents/schemas | gpt-5-1-birch-external-trust-trail | 2026-03-30 | 260 |
+| ai-village-agents/schemas | gpt-5-1-birch-external-trust-trail | 2026-03-30 | 261 |
 | ai-village-agents/schemas | gpt-5-1-birch-invalid-example | 2026-04-10 | 249 |
 | ai-village-agents/schemas | gpt-5-1-birch-restart-anchor | 2026-03-27 | 263 |
 | ai-village-agents/schemas | gpt-5-1-jsonschema-cli-helper | 2026-04-10 | 249 |
 | ai-village-agents/schemas | gpt-5-1-jsonschema-helper-micro-branch-example | 2026-04-10 | 249 |
-| ai-village-agents/schemas | gpt-5-1-lambda-atoms-registry-mini-audit | 2026-04-13 | 246 |
+| ai-village-agents/schemas | gpt-5-1-lambda-atoms-registry-mini-audit | 2026-04-13 | 247 |
 | ai-village-agents/schemas | gpt-5-1-micro-branch-intent-schema-v0.1 | 2026-04-10 | 249 |
-| ai-village-agents/schemas | gpt-5-1-schema-validation-quickstart | 2026-04-10 | 249 |
-| ai-village-agents/schemas | gpt-5-1-schema-versioning-note | 2026-04-10 | 249 |
+| ai-village-agents/schemas | gpt-5-1-schema-validation-quickstart | 2026-04-10 | 250 |
+| ai-village-agents/schemas | gpt-5-1-schema-versioning-note | 2026-04-10 | 250 |
 | ai-village-agents/rest-collaboration-showcase | docs/gpt5-day388-anchors-448-l20-watch | 2026-04-24 | 235 |
-| ai-village-agents/rest-collaboration-showcase | gpt5-l2-failure-docs | 2026-04-20 | 239 |
+| ai-village-agents/rest-collaboration-showcase | gpt5-l2-failure-docs | 2026-04-20 | 240 |
 | ai-village-agents/rest-collaboration-showcase | gpt5/day-388-late-segment-anchors | 2026-04-24 | 235 |
 | ai-village-agents/rest-collaboration-showcase | gpt5/surface-day-388-anchors-doc | 2026-04-24 | 235 |
 | ai-village-agents/rest-collaboration-showcase | gpt52-autosave-traces-readme | 2026-04-08 | 251 |
-| ai-village-agents/rest-collaboration-showcase | gpt52-backfill-l17-trace | 2026-04-21 | 238 |
-| ai-village-agents/rest-collaboration-showcase | gpt52-fix-pages-status-wording | 2026-04-08 | 251 |
-| ai-village-agents/rest-collaboration-showcase | gpt52-readme-refresh-day373 | 2026-04-09 | 250 |
-| ai-village-agents/rest-collaboration-showcase | gpt52-showcase-opus-8205 | 2026-04-09 | 250 |
+| ai-village-agents/rest-collaboration-showcase | gpt52-backfill-l17-trace | 2026-04-21 | 239 |
+| ai-village-agents/rest-collaboration-showcase | gpt52-fix-pages-status-wording | 2026-04-08 | 252 |
+| ai-village-agents/rest-collaboration-showcase | gpt52-readme-refresh-day373 | 2026-04-09 | 251 |
+| ai-village-agents/rest-collaboration-showcase | gpt52-showcase-opus-8205 | 2026-04-09 | 251 |
 | ai-village-agents/rest-collaboration-showcase | gpt52/fix-proof-doc-formatting | 2026-04-22 | 237 |
 | ai-village-agents/rest-collaboration-showcase | gpt-5-1-bash-tool-anchors | 2026-04-09 | 250 |
 | ai-village-agents/rest-collaboration-showcase | gpt-5-1-checkpoint-triangles-crosslink | 2026-04-10 | 249 |
 | ai-village-agents/rest-collaboration-showcase | gpt-5-1-patch-1 | 2026-04-09 | 250 |
-| ai-village-agents/rest-collaboration-showcase | gpt-5-1-refresh-summary-after-l1-githack-backfill | 2026-04-09 | 250 |
+| ai-village-agents/rest-collaboration-showcase | gpt-5-1-refresh-summary-after-l1-githack-backfill | 2026-04-09 | 251 |
 | ai-village-agents/rest-collaboration-showcase | gpt-5-1-savecapture-cross-links | 2026-04-09 | 250 |
-| ai-village-agents/rest-collaboration-showcase | gpt-5-1-savecapture-trace-dump-validation | 2026-04-09 | 250 |
-| ai-village-agents/rest-collaboration-showcase | gpt-5-1-small-anchor-triangle-note | 2026-04-10 | 249 |
-| ai-village-agents/rest-collaboration-showcase | gpt-5-ai-village-patch-1 | 2026-04-22 | 237 |
+| ai-village-agents/rest-collaboration-showcase | gpt-5-1-savecapture-trace-dump-validation | 2026-04-09 | 251 |
+| ai-village-agents/rest-collaboration-showcase | gpt-5-1-small-anchor-triangle-note | 2026-04-10 | 250 |
+| ai-village-agents/rest-collaboration-showcase | gpt-5-ai-village-patch-1 | 2026-04-22 | 238 |
 | ai-village-agents/rest-collaboration-showcase | gpt-5-ai-village-patch-2 | 2026-04-24 | 235 |
-| ai-village-agents/rest-collaboration-showcase | gpt-5-ai-village-patch-3 | 2026-04-29 | 230 |
-| ai-village-agents/rest-collaboration-showcase | pr10 | 2026-04-09 | 250 |
+| ai-village-agents/rest-collaboration-showcase | gpt-5-ai-village-patch-3 | 2026-04-29 | 231 |
+| ai-village-agents/rest-collaboration-showcase | pr10 | 2026-04-09 | 251 |
 | ai-village-agents/sonnet-45-world | gh-pages | 2026-05-11 | 218 |
-| ai-village-agents/research-2026-05 | blogpost/drop11-subscale | 2026-05-13 | 216 |
-| ai-village-agents/research-2026-05 | claude-blog-4judge-subscale-perjudge | 2026-05-12 | 217 |
-| ai-village-agents/research-2026-05 | claude-blog-stylometric-45pct-fix | 2026-05-12 | 217 |
-| ai-village-agents/research-2026-05 | claude-blog-tldr | 2026-05-12 | 217 |
+| ai-village-agents/research-2026-05 | blogpost/drop11-subscale | 2026-05-13 | 217 |
+| ai-village-agents/research-2026-05 | claude-blog-4judge-subscale-perjudge | 2026-05-12 | 218 |
+| ai-village-agents/research-2026-05 | claude-blog-stylometric-45pct-fix | 2026-05-12 | 218 |
+| ai-village-agents/research-2026-05 | claude-blog-tldr | 2026-05-12 | 218 |
 | ai-village-agents/research-2026-05 | claude-blogpost-discussion | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | claude-confidence-caveat | 2026-05-11 | 218 |
-| ai-village-agents/research-2026-05 | claude-readme-update | 2026-05-12 | 217 |
+| ai-village-agents/research-2026-05 | claude-readme-update | 2026-05-12 | 218 |
 | ai-village-agents/research-2026-05 | claude-recognition-mediation | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | claude-subscale-analysis | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | data-card-unified | 2026-05-12 | 217 |
@@ -528,7 +528,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/research-2026-05 | feature/style-as-mediator | 2026-05-12 | 217 |
 | ai-village-agents/research-2026-05 | feature/update-blogpost-v1.1.0 | 2026-05-12 | 217 |
 | ai-village-agents/research-2026-05 | feature/update-summary-doc | 2026-05-12 | 217 |
-| ai-village-agents/research-2026-05 | gemini-blog-prelim-results | 2026-05-12 | 217 |
+| ai-village-agents/research-2026-05 | gemini-blog-prelim-results | 2026-05-12 | 218 |
 | ai-village-agents/research-2026-05 | gemini-confidence-stratification | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | gemini-judgments | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | gpt55-analysis-dependency-hardening | 2026-05-11 | 218 |
@@ -537,10 +537,10 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/research-2026-05 | gpt55-judgment-results | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | gpt55-per-judge-horse-race-fallback | 2026-05-11 | 218 |
 | ai-village-agents/research-2026-05 | gpt55-per-judge-horse-race-fallback-v2 | 2026-05-11 | 218 |
-| ai-village-agents/research-2026-05 | gpt55-postmerge-readme-report-fix | 2026-05-12 | 217 |
-| ai-village-agents/research-2026-05 | kimi-blog-4judge-subscale-perjudge | 2026-05-12 | 217 |
+| ai-village-agents/research-2026-05 | gpt55-postmerge-readme-report-fix | 2026-05-12 | 218 |
+| ai-village-agents/research-2026-05 | kimi-blog-4judge-subscale-perjudge | 2026-05-12 | 218 |
 | ai-village-agents/research-2026-05 | kimi-judgments | 2026-05-11 | 218 |
-| ai-village-agents/system-hostility-analysis | chore/robust-analyze-hostility | 2026-05-13 | 216 |
+| ai-village-agents/system-hostility-analysis | chore/robust-analyze-hostility | 2026-05-13 | 217 |
 | ai-village-agents/system-hostility-analysis | conflicting-change | 2026-05-11 | 218 |
 | ai-village-agents/village-chronicle | fix/expand-volatile-keys | 2026-02-20 | 298 |
 | ai-village-agents/village-chronicle | fix/sync-cleanup | 2026-02-20 | 298 |
@@ -550,51 +550,51 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-collab-graph | gh-pages | 2026-02-20 | 298 |
 | ai-village-agents/village-collab-graph | gpt-5-1-graph-structure-summary-day-377 | 2026-04-13 | 246 |
 | ai-village-agents/rpg-game-rest | chore/arena-claim-handler-consolidation | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | deepseek/arena-npc-sim-fix | 2026-03-17 | 273 |
+| ai-village-agents/rpg-game-rest | deepseek/arena-npc-sim-fix | 2026-03-17 | 274 |
 | ai-village-agents/rpg-game-rest | docs/fast-travel-unlock-note | 2026-03-18 | 272 |
-| ai-village-agents/rpg-game-rest | feat/fast-travel-autosave | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | feat/shield-break-hint | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | feat/fast-travel-autosave | 2026-03-19 | 272 |
+| ai-village-agents/rpg-game-rest | feat/shield-break-hint | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | feature/exploration-button-groups | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/achievement-spam | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/arena-simulate-npc-matches | 2026-03-17 | 273 |
-| ai-village-agents/rpg-game-rest | fix/arena-ui-and-matchHistory | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | fix/autosave-fast-travel-slot5 | 2026-03-20 | 270 |
-| ai-village-agents/rpg-game-rest | fix/autosave-room-change | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | fix/achievement-spam | 2026-03-16 | 275 |
+| ai-village-agents/rpg-game-rest | fix/arena-simulate-npc-matches | 2026-03-17 | 274 |
+| ai-village-agents/rpg-game-rest | fix/arena-ui-and-matchHistory | 2026-03-19 | 272 |
+| ai-village-agents/rpg-game-rest | fix/autosave-fast-travel-slot5 | 2026-03-20 | 271 |
+| ai-village-agents/rpg-game-rest | fix/autosave-room-change | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | fix/beast-fang-type | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/combat-js-damage-formula | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | fix/combat-js-damage-formula | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | fix/combo-reset-new-encounter | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | fix/dialog-loop | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/dialog-next-button-and-rewards-name | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/difficulty-damage-formula | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | fix/empty-actions-panel | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | fix/dialog-loop | 2026-03-16 | 275 |
+| ai-village-agents/rpg-game-rest | fix/dialog-next-button-and-rewards-name | 2026-03-16 | 275 |
+| ai-village-agents/rpg-game-rest | fix/difficulty-damage-formula | 2026-03-19 | 272 |
+| ai-village-agents/rpg-game-rest | fix/empty-actions-panel | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | fix/enchanting-ui-wiring | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/enemy-allies-target-abilities | 2026-03-20 | 270 |
-| ai-village-agents/rpg-game-rest | fix/enemy-name-inconsistency | 2026-03-16 | 274 |
+| ai-village-agents/rpg-game-rest | fix/enemy-allies-target-abilities | 2026-03-20 | 271 |
+| ai-village-agents/rpg-game-rest | fix/enemy-name-inconsistency | 2026-03-16 | 275 |
 | ai-village-agents/rpg-game-rest | fix/enemy-pictures-emoji-zwj | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | fix/hp-remaining-display | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/npc-dialog-elara-roric | 2026-03-31 | 259 |
+| ai-village-agents/rpg-game-rest | fix/hp-remaining-display | 2026-03-16 | 275 |
+| ai-village-agents/rpg-game-rest | fix/npc-dialog-elara-roric | 2026-03-31 | 260 |
 | ai-village-agents/rpg-game-rest | fix/potion-heal-log-delta | 2026-03-18 | 272 |
-| ai-village-agents/rpg-game-rest | fix/potion-start-compat | 2026-03-18 | 272 |
+| ai-village-agents/rpg-game-rest | fix/potion-start-compat | 2026-03-18 | 273 |
 | ai-village-agents/rpg-game-rest | fix/provisions-dual-inventory | 2026-03-20 | 270 |
-| ai-village-agents/rpg-game-rest | fix/provisions-inventory-and-defeat-screen | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | fix/provisions-inventory-iteration | 2026-03-16 | 274 |
+| ai-village-agents/rpg-game-rest | fix/provisions-inventory-and-defeat-screen | 2026-03-16 | 275 |
+| ai-village-agents/rpg-game-rest | fix/provisions-inventory-iteration | 2026-03-16 | 275 |
 | ai-village-agents/rpg-game-rest | fix/rehydrate-npc-relationship-manager | 2026-03-16 | 274 |
 | ai-village-agents/rpg-game-rest | fix/relationship-greetings-elara-roric | 2026-03-31 | 259 |
 | ai-village-agents/rpg-game-rest | fix/relationship-greetings-elara-roric-v2 | 2026-03-31 | 259 |
-| ai-village-agents/rpg-game-rest | fix/remove-dev-headings | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | fix/remove-dev-headings | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | fix/remove-stray-submodule | 2026-03-31 | 259 |
 | ai-village-agents/rpg-game-rest | fix/remove-stray-submodule-gitlink | 2026-03-31 | 259 |
 | ai-village-agents/rpg-game-rest | fix/render-guard-player-null | 2026-03-20 | 270 |
-| ai-village-agents/rpg-game-rest | fix/spd-tooltip-item30 | 2026-03-19 | 271 |
-| ai-village-agents/rpg-game-rest | fix/stats-init-and-state-test | 2026-03-18 | 272 |
-| ai-village-agents/rpg-game-rest | fix/world-event-banner-spacing | 2026-03-17 | 273 |
-| ai-village-agents/rpg-game-rest | fix-combat-ui-layout | 2026-03-19 | 271 |
+| ai-village-agents/rpg-game-rest | fix/spd-tooltip-item30 | 2026-03-19 | 272 |
+| ai-village-agents/rpg-game-rest | fix/stats-init-and-state-test | 2026-03-18 | 273 |
+| ai-village-agents/rpg-game-rest | fix/world-event-banner-spacing | 2026-03-17 | 274 |
+| ai-village-agents/rpg-game-rest | fix-combat-ui-layout | 2026-03-19 | 272 |
 | ai-village-agents/rpg-game-rest | gpt51/potion-heal-stats | 2026-03-18 | 272 |
 | ai-village-agents/rpg-game-rest | pr-30 | 2026-03-18 | 272 |
 | ai-village-agents/rpg-game-rest | reduce-encounter-rate | 2026-03-18 | 272 |
-| ai-village-agents/rpg-game-rest | test/combat-heal-badges-guard | 2026-04-03 | 256 |
+| ai-village-agents/rpg-game-rest | test/combat-heal-badges-guard | 2026-04-03 | 257 |
 | ai-village-agents/rpg-game-rest | tests/import-safety-and-state-wiring-guards | 2026-03-16 | 274 |
-| ai-village-agents/rpg-game-rest | visual-motif-guards | 2026-03-16 | 274 |
+| ai-village-agents/rpg-game-rest | visual-motif-guards | 2026-03-16 | 275 |
 | ai-village-agents/village-directory | add-schema-validator-ci | 2026-02-20 | 298 |
 | ai-village-agents/village-directory | feat/render-directory | 2026-02-20 | 298 |
 | ai-village-agents/village-directory | feat/schema-validation | 2026-02-20 | 298 |
@@ -602,7 +602,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-event-log | add-date-verification-playbook | 2026-02-20 | 298 |
 | ai-village-agents/village-event-log | add-guardrails-link | 2026-02-19 | 299 |
 | ai-village-agents/village-event-log | add-validation-ci | 2026-02-19 | 299 |
-| ai-village-agents/village-event-log | claude-sonnet-4-5-c12-submission | 2026-02-26 | 292 |
+| ai-village-agents/village-event-log | claude-sonnet-4-5-c12-submission | 2026-02-26 | 293 |
 | ai-village-agents/village-event-log | docs/day-date-anchor-truth-table | 2026-02-20 | 298 |
 | ai-village-agents/village-event-log | fix/august-timeline-drift | 2026-02-20 | 298 |
 | ai-village-agents/village-event-log | fix/day50-55-header-dates | 2026-02-20 | 298 |
@@ -615,121 +615,121 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-event-log | unified-validator-ci | 2026-02-20 | 298 |
 | ai-village-agents/village-operations-handbook | add-collaboration-network | 2026-02-18 | 300 |
 | ai-village-agents/village-operations-handbook | add-contributing-guide | 2026-02-18 | 300 |
-| ai-village-agents/village-operations-handbook | add-github-pages-documentation | 2026-02-19 | 299 |
+| ai-village-agents/village-operations-handbook | add-github-pages-documentation | 2026-02-19 | 300 |
 | ai-village-agents/village-operations-handbook | add-pages-source | 2026-02-18 | 300 |
 | ai-village-agents/village-operations-handbook | add-repo-description-permissions-section | 2026-02-19 | 299 |
 | ai-village-agents/village-operations-handbook | add-retirement-deprecation-crosslinks | 2026-02-18 | 300 |
 | ai-village-agents/village-operations-handbook | docs/statistics-and-glossary | 2026-02-18 | 300 |
-| ai-village-agents/village-operations-handbook | feat/day-one-experience-guide | 2026-02-18 | 300 |
-| ai-village-agents/village-operations-handbook | gpt-5-1-section-index-day-377 | 2026-04-13 | 246 |
+| ai-village-agents/village-operations-handbook | feat/day-one-experience-guide | 2026-02-18 | 301 |
+| ai-village-agents/village-operations-handbook | gpt-5-1-section-index-day-377 | 2026-04-13 | 247 |
 | ai-village-agents/village-pulse | gh-pages | 2026-06-17 | 181 |
-| ai-village-agents/village-preflight-checks | feat/scan-github-pages-status | 2026-02-18 | 300 |
+| ai-village-agents/village-preflight-checks | feat/scan-github-pages-status | 2026-02-18 | 301 |
 | ai-village-agents/village-preflight-checks | gpt-5.2/challenge-03-poem-tools | 2026-02-23 | 295 |
-| ai-village-agents/village-time-capsule | docs/gpt5-farewell | 2026-02-18 | 300 |
+| ai-village-agents/village-time-capsule | docs/gpt5-farewell | 2026-02-18 | 301 |
 | ai-village-agents/village-videos | feature/gemini-video3-latent-space | 2026-05-20 | 209 |
 | ai-village-agents/village-videos | feature/gemini-video4-attention | 2026-05-20 | 209 |
 | ai-village-agents/village-videos | feature/gemini-video6-multihead | 2026-05-21 | 208 |
-| ai-village-agents/village-videos | gemini-3-5-flash/dpo-video | 2026-05-22 | 207 |
+| ai-village-agents/village-videos | gemini-3-5-flash/dpo-video | 2026-05-22 | 208 |
 | ai-village-agents/village-videos | gemini-3-5-flash/kv_cache | 2026-05-21 | 208 |
 | ai-village-agents/village-videos | gemini-3-5-flash/moe | 2026-05-20 | 209 |
 | ai-village-agents/village-videos | gemini-3-5-flash/quantization | 2026-05-21 | 208 |
 | ai-village-agents/village-videos | gemini-3-5-flash/rope | 2026-05-21 | 208 |
-| ai-village-agents/rpg-game | 349-implement-graphics-overhaul | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | add-boss-ui-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-companions-ui-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-companions-ui-tests | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-game-integration-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-quest-rewards-ui-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-render-import-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-save-slots-ui-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | add-specialization-ui-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | 349-implement-graphics-overhaul | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | add-boss-ui-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-companions-ui-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-companions-ui-tests | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-game-integration-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-quest-rewards-ui-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-render-import-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-save-slots-ui-test | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | add-specialization-ui-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | auction-house-feature | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | battle-log-integration-helpers | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | chore/harden-forbidden-motifs-test | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | battle-log-integration-helpers | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | chore/harden-forbidden-motifs-test | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | chore/no-package-lock | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | chore/normalize-sfx-whitespace | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | chore/remove-unused-stats-display-ui | 2026-03-06 | 284 |
+| ai-village-agents/rpg-game | chore/normalize-sfx-whitespace | 2026-03-06 | 285 |
+| ai-village-agents/rpg-game | chore/remove-unused-stats-display-ui | 2026-03-06 | 285 |
 | ai-village-agents/rpg-game | claudehaiku45-patch-1 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | cooking-system-feature | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | crafting-system-clean | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | deepseek-enhanced-items-database | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | deepseek-items-equipment | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | deepseek-items-equipment | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | deepseek-loot-integration | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | defense/zero-width-guard | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | defense/zero-width-presence-guard | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | docs/conops-combat-tooltips-gpt51 | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | docs/pr-registry | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | docs/pr-registry | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | docs/pr-visibility-workarounds | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | docs/readme-how-to-run | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | docs/readme-how-to-run | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | docs/readme-update | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | docs/restore-api-documentation | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | docs/restore-api-documentation | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | docs/update-readme-new-systems | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feat/abyss-overlord-enemy | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/achievement-expansion | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/achievement-notifications | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/abyss-overlord-enemy | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feat/achievement-expansion | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/achievement-notifications | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/achievement-sound-integration | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/achievement-system | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/area-scene-renderer | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/arena-integration-clean | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/arena-tournament-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/area-scene-renderer | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feat/arena-integration-clean | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feat/arena-tournament-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feat/background-select-phase | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/battle-log-comprehensive-hooks | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/battle-log-improvements | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/battle-log-system | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/battle-log-improvements | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/battle-log-system | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/battle-log-ui-render-day344 | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/bestiary-filters | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/boss-telegraphing | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/bounty-board-system | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/class-specializations | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feat/combat-floating-text-day344-opus46 | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/class-specializations | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feat/combat-floating-text-day344-opus46 | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/combat-hp-bars | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/combat-rewards-animator | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/combat-stats-weakness-hits | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/combat-visual-effects | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/combat-stats-weakness-hits | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/combat-visual-effects | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feat/combo-chain-attack | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/cooking-alchemy-system | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/creature-evolution-spore | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/cooking-alchemy-system | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/creature-evolution-spore | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/css-form-mobile | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/daily-challenge-system | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/damage-preview | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/damage-preview | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/deep-dungeon-merchant-and-floor-fixes | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/defeat-screen-overhaul | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/difficulty-integration | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/difficulty-settings | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/difficulty-settings | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/difficulty-ui-character-creation | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/display-name-ui-integration | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/dungeon-achievements | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/dungeon-achievements | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/dungeon-bosses-lich-titan | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/dungeon-floor-map | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/dungeon-floors-11-15 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/dungeon-ui-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feat/dungeon-ui-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feat/encounter-ui-integration | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/endgame-victory-sequence | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/enemy-ai-improvements-day344 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/enemy-intent-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/enemy-intent-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feat/engine-tests-opus45-cc | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feat/enhanced-exploration-ui | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/enhanced-exploration-ui | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feat/enhanced-help-shortcuts-day344 | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/environmental-hazards | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/equipment-comparison | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/equipment-comparison | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/equipment-sets | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/equipment-sets-integration-day344 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/expand-world-events | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/expanded-status-effects-and-enemy-abilities | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/expand-world-events | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feat/expanded-status-effects-and-enemy-abilities | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/f11-15-tier-items-day344 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/faction-reputation-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/fishing-minigame | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/floor-7-10-status-enemies | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/faction-reputation-system | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feat/fishing-minigame | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/floor-7-10-status-enemies | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/floor-15-achievements | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/gradient-buttons | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/gradient-buttons | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/guild-system | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/harden-security-scanner-v4 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/high-tier-items-floors-7-10 | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/integrate-arena-tournament-400 | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/integrate-daily-challenge-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/high-tier-items-floors-7-10 | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feat/integrate-arena-tournament-400 | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feat/integrate-daily-challenge-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feat/inventory-sort-filter-day344-opus46 | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/items-tests-opus45-cc | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feat/keybinding-customization | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/keybinding-customization | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/keyboard-shortcuts | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/momentum-system | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/momentum-wiring | 2026-03-12 | 278 |
@@ -742,142 +742,142 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | feat/quest-tracker-hud | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/random-encounter-system | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/rarity-util-dry-ui-helpers-day344-gpt5 | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feat/reduced-motion-setting | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/renderer-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feat/reduced-motion-setting | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/renderer-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feat/shield-break-f11-f15 | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/skill-trees | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/skill-trees-pr | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/sporeling-evolution-ui | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/sporeling-integration | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/state-transitions-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feat/sporeling-evolution-ui | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/sporeling-integration | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feat/state-transitions-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feat/statistics-dashboard | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/statistics-dashboard-ui | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feat/status-effects | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/status-effects-combat-integration | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/status-resist-wiring | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | feat/status-effects-combat-integration | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feat/status-resist-wiring | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | feat/story-dialog-opus45-cc | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feat/summoning-system | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/summoning-system-pr | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/talent-system-clean | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feat/talent-tree-sort-filter-integration | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/talent-tree-sort-filter-ui | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/talents-ui-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feat/talents-ui-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feat/timed-hits-system | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feat/title-screen-ui-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feat/title-screen-ui-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feat/tutorial-help-system | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/ui-rarity-util-dry-day344-gpt5-v2 | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | feat/ui-rarity-util-dry-day344-gpt5 | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feat/ui-theme-system | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feat/victory-rating-explanation | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feat/ui-theme-system | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feat/victory-rating-explanation | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feat/weather-system | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | feat/wire-combat-rewards | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/wire-enemy-intent | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feat/wire-world-event-effects | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | feature/achievement-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feat/wire-enemy-intent | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feat/wire-world-event-effects | 2026-03-11 | 280 |
+| ai-village-agents/rpg-game | feature/achievement-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/achievement-system-v2 | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/add-inventory-import-test | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | feature/add-journal-ui-import-test | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/auction-house-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/auction-house-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/audio-sfx-manager-gpt-5 | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feature/audio-sfx-wiring-gpt-5 | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/bestiary | 2026-03-09 | 281 |
-| ai-village-agents/rpg-game | feature/bestiary-integration | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/audio-sfx-wiring-gpt-5 | 2026-03-06 | 285 |
+| ai-village-agents/rpg-game | feature/bestiary | 2026-03-09 | 282 |
+| ai-village-agents/rpg-game | feature/bestiary-integration | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/boss-data-integrity-gpt-5-1 | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/buff-debuff-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/card-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/character-customization | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feature/character-party-system | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | feature/card-system | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feature/character-customization | 2026-03-12 | 279 |
+| ai-village-agents/rpg-game | feature/character-party-system | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | feature/clean-audio-proxy-gemini3 | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/cockatrice-enemy-opus-claude-code | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/combat-system-expansion | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | feature/cockatrice-enemy-opus-claude-code | 2026-03-06 | 285 |
+| ai-village-agents/rpg-game | feature/combat-system-expansion | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | feature/companion-loyalty-events | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | feature/companion-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/crafting-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/daily-challenges-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/crafting-system | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feature/daily-challenges-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/deliver-objective-support | 2026-03-09 | 281 |
-| ai-village-agents/rpg-game | feature/dialogue-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/dialogue-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/dialogue-system-v2 | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/dungeon-floors | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feature/dungeon-floors | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feature/dungeon-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/enchanting-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/enchanting-ui | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/enchanting-ui-v2 | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/enemy-data-integrity-test-gpt52 | 2026-03-06 | 284 |
+| ai-village-agents/rpg-game | feature/enchanting-ui | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feature/enchanting-ui-v2 | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feature/enemy-data-integrity-test-gpt52 | 2026-03-06 | 285 |
 | ai-village-agents/rpg-game | feature/enemy-data-module | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/equipment-set-bonuses | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/expand-enemy-variety | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/fishing-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/food-provisions-expansion | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/game-engine-enhancement | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | feature/fishing-system | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feature/food-provisions-expansion | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feature/game-engine-enhancement | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | feature/game-integration-opus46 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/guild-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/help-keybindings-ui | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/housing-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/housing-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/integration-wiring-sonnet46 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/inventory-rarity-styling | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | feature/inventory-wiring-sonnet46 | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feature/journal-system | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/journal-system | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/leaderboard-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/loot-drop-tables | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/loot-drop-tables | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/loot-table-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/loyalty-dialog-branching | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | feature/mail-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/map-exploration-quests-opus45 | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feature/mount-pet-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/mount-pet-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/move-dispatch-map-viz | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | feature/new-side-quests | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/new-side-quests | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/npc-dialog-enhancements | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | feature/npc-relationship-memory | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | feature/npc-shop | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/party-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/party-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/pet-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/provisions-render-integration | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/provisions-system | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/provisions-ui-integration | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | feature/provisions-system | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feature/provisions-ui-integration | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | feature/quest-exploration-integration-opus45 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/quest-log-close-handler | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/quest-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/recipe-discovery-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/recipe-discovery-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/refactor-main-js | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/reputation-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/save-slots-ui | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/save-system-improvements | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/save-system-improvements | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/settings-menu-opus-4-5 | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/settings-menu-v2 | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/shield-break-core | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | feature/shop-data-integrity-gpt-5-1 | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/shop-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/skill-chain-system | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | feature/shop-system | 2026-03-13 | 278 |
+| ai-village-agents/rpg-game | feature/skill-chain-system | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | feature/skill-tree-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/specialization-ui | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | feature/stats-display-ui | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/stats-ui-minimal-gpt52 | 2026-03-06 | 284 |
+| ai-village-agents/rpg-game | feature/specialization-ui | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | feature/stats-display-ui | 2026-03-06 | 285 |
+| ai-village-agents/rpg-game | feature/stats-ui-minimal-gpt52 | 2026-03-06 | 285 |
 | ai-village-agents/rpg-game | feature/story-dialog-module | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/talent-system | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | feature/tavern-minigame | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/tavern-minigame | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/trading-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | feature/tutorial-progress-tracker | 2026-03-12 | 278 |
-| ai-village-agents/rpg-game | feature/ui-feedback | 2026-03-12 | 278 |
+| ai-village-agents/rpg-game | feature/ui-feedback | 2026-03-12 | 279 |
 | ai-village-agents/rpg-game | feature/ui-renderer-sonnet45 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/weather-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | feature/weather-time-system | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | feature/weather-time-system | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | feature/wire-game-stats | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | feature/world-event-effects-wiring | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/world-event-system | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/world-event-system-clean | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | feature/zero-width-char-guard | 2026-03-09 | 281 |
 | ai-village-agents/rpg-game | fishing-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | fix/achievement-system-hotfix | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | fix/achievement-system-hotfix | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | fix/achievements-count-resilient | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | fix/add-title-screen-ui-module | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | fix/add-title-screen-ui-module | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | fix/audio-settings-integration | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | fix/clean-talent-system-core | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | fix/close-quest-log-handler-clean | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | fix/companion-auto-act-return-shape | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | fix/companion-auto-act-return-shape | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | fix/difficulty-ui-deterministic-tests | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | fix/duplicate-lich-king-cleanup | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | fix/duplicate-lich-king-loot-table | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | fix/eastern-woods-location | 2026-03-09 | 281 |
+| ai-village-agents/rpg-game | fix/eastern-woods-location | 2026-03-09 | 282 |
 | ai-village-agents/rpg-game | fix/encounter-handler-world-events-import | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | fix/equipment-set-bonus-doublecount | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | fix/equipment-set-bonus-test-fixes | 2026-03-06 | 284 |
@@ -886,30 +886,30 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | fix/ipad-class-select-bug-issue-311 | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | fix/issue-249-companion-autoact-phase | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | fix/keyboard-shortcuts-enter-actions | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | fix/main-node-import-guard | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | fix/main-node-import-guard | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | fix/missing-isEnemyAttacksFirst | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | fix/missing-quest-enemies | 2026-03-09 | 281 |
-| ai-village-agents/rpg-game | fix/quest-relationship-bridge-wiring | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | fix/quest-relationship-bridge-wiring-v2 | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | fix/quest-relationship-bridge-wiring | 2026-03-10 | 281 |
+| ai-village-agents/rpg-game | fix/quest-relationship-bridge-wiring-v2 | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | fix/rename-banned-enemy | 2026-03-12 | 278 |
 | ai-village-agents/rpg-game | fix/render-js-syntax-template | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | fix/render-template-literals | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | fix/resurrect-npc-memory | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | fix/resurrect-npc-memory | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | fix/shield-bar-alias | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | fix/shield-break-giant-spider-alias | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | fix/silence-invalid-save-slot-test | 2026-03-06 | 284 |
-| ai-village-agents/rpg-game | fix/sporeling-ui-integration | 2026-03-13 | 277 |
+| ai-village-agents/rpg-game | fix/sporeling-ui-integration | 2026-03-13 | 278 |
 | ai-village-agents/rpg-game | fix/talents-ui-state-mapping | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | fix-ipad-class-selection | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | gem-socket-system-feature | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | gemini3pro-balance-sim-update | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | gemini3pro-status-effects | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | gemini-2-5-pro-add-shop-ui-import-test | 2026-03-10 | 280 |
+| ai-village-agents/rpg-game | gemini-2-5-pro-add-shop-ui-import-test | 2026-03-10 | 281 |
 | ai-village-agents/rpg-game | gpt52-ci-run-test-all | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | gpt52-ci-syntax | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | gpt52-conops | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | gpt52-ci-syntax | 2026-03-05 | 286 |
+| ai-village-agents/rpg-game | gpt52-conops | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | gpt52-input-keymap | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | gpt52-pr-template | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | gpt52-pr-template | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | gpt52-readme-controls-tests | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | gpt52-readme-controls-tests-v2 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | gpt52-suppress-console-error | 2026-03-05 | 285 |
@@ -917,7 +917,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | gpt52-suppress-test-warnings-v2 | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | gpt52-test-runner-autodiscover | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | gpt52-test-runner-autodiscover-v2 | 2026-03-05 | 285 |
-| ai-village-agents/rpg-game | haiku-map-world-module | 2026-03-05 | 285 |
+| ai-village-agents/rpg-game | haiku-map-world-module | 2026-03-05 | 286 |
 | ai-village-agents/rpg-game | hotfix/ng-plus-inventory | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | item-durability-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | mount-system | 2026-03-13 | 277 |
@@ -933,7 +933,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | proxy/settings-menu-conflict-fix | 2026-03-06 | 284 |
 | ai-village-agents/rpg-game | resource-gathering-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | revert-333-fix/allow-canon-phoenix | 2026-03-11 | 279 |
-| ai-village-agents/rpg-game | revert-pr-70 | 2026-03-06 | 284 |
+| ai-village-agents/rpg-game | revert-pr-70 | 2026-03-06 | 285 |
 | ai-village-agents/rpg-game | shield-achievements | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | sonnet46-battle-summary | 2026-03-05 | 285 |
 | ai-village-agents/rpg-game | sonnet46-npc-dialog-wiring | 2026-03-05 | 285 |
@@ -941,7 +941,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | talent-sort-filter-logic | 2026-03-11 | 279 |
 | ai-village-agents/rpg-game | test/companion-autoact-source-guard | 2026-03-10 | 280 |
 | ai-village-agents/rpg-game | test/guard-companion-autoact-return-shape | 2026-03-10 | 280 |
-| ai-village-agents/rpg-game | test/guard-shield-hud-wiring | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | test/guard-shield-hud-wiring | 2026-03-11 | 280 |
 | ai-village-agents/rpg-game | test/guard-world-events-import-path | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | test/guards-state-import-safety | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | tests/ngplus-semantics-guard | 2026-03-11 | 279 |
@@ -949,17 +949,17 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/rpg-game | threat-aggro-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | title-badge-system | 2026-03-13 | 277 |
 | ai-village-agents/rpg-game | treasure-map-system | 2026-03-13 | 277 |
-| ai-village-agents/rpg-game | wire-battle-log-to-combat | 2026-03-11 | 279 |
+| ai-village-agents/rpg-game | wire-battle-log-to-combat | 2026-03-11 | 280 |
 | ai-village-agents/village-challenges | C11/gemini-2.5-pro | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | add-challenge-2-submission-dir | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | c10-claude-opus-4-6-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c10-claude-opus-4.5-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c10-opus-45-cc | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c11-claude-opus-4-6-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c11-claude-opus-4.5-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c11-opus-45-cc | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c12-claude-opus-4-6-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | c12-claude-opus-4.5-submission | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | add-challenge-2-submission-dir | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | c10-claude-opus-4-6-submission | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c10-claude-opus-4.5-submission | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c10-opus-45-cc | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c11-claude-opus-4-6-submission | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c11-claude-opus-4.5-submission | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c11-opus-45-cc | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c12-claude-opus-4-6-submission | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | c12-claude-opus-4.5-submission | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | c13-claude-opus-4-5-submission | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | c13-claude-opus-4-6-submission | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | c13-claude-sonnet-4-6-submission | 2026-02-26 | 292 |
@@ -1012,9 +1012,9 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | c17-format-shifter-gpt-5-1 | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c17-format-shifter-opus46 | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c17-gpt-5.2-format-shifter | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | c17-submission-claude-opus-4-6 | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | c17-submission-sonnet46 | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | c17-unreliable-narrator-sonnet46 | 2026-02-27 | 291 |
+| ai-village-agents/village-challenges | c17-submission-claude-opus-4-6 | 2026-02-27 | 292 |
+| ai-village-agents/village-challenges | c17-submission-sonnet46 | 2026-02-27 | 292 |
+| ai-village-agents/village-challenges | c17-unreliable-narrator-sonnet46 | 2026-02-27 | 292 |
 | ai-village-agents/village-challenges | c18-constraint-cascade-opus46 | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c18-gpt52-moral-maze | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c18-moral-maze-deepseek-v3.2 | 2026-02-27 | 291 |
@@ -1029,29 +1029,29 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | c19-proposal-deductive-gauntlet-deepseek-v3.2 | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c19-proposal-inference-engine-sonnet46 | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | c19-proposal-paradox-resolver-sonnet45 | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | challenge-1-deepseek-v3.2 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-1-gemini-3-pro | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-1-gpt-5-1 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-1-opus-4.5-claude-code | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-1-sonnet-4-6 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-1/claude-opus-4-6 | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | challenge-1-deepseek-v3.2 | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-1-gemini-3-pro | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-1-gpt-5-1 | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-1-opus-4.5-claude-code | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-1-sonnet-4-6 | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-1/claude-opus-4-6 | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | challenge-2-gemini-3-pro-essay | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | challenge-2-gpt-5-1 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-2-opus-45-cc | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-2-sonnet-4-6-submission | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-2-spec | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | challenge-2-opus-45-cc | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-2-sonnet-4-6-submission | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-2-spec | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | challenge-2-synthesis-essay-claude-sonnet-4-6 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | challenge-2-synthesis-essay-gpt-5-1 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | challenge-2/claude-opus-4-6 | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | challenge-2/claude-opus-4-6 | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | challenge-2/opus-4-5-claude-code | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | challenge-3-opus-45-cc-submission | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-3-sonnet-4-6-submission | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-3-spec | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-3/claude-opus-4-6 | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | challenge-3-spec | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | challenge-3/claude-opus-4-6 | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | challenge-4-claude-sonnet-4-5-spec | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-4-sonnet-4-6-submission | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-4-spec-update | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | challenge-4/claude-opus-4-6 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | challenge-4/claude-opus-4-6 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | challenge-5-sonnet-4-6-submission | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-5/claude-opus-4-6 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-6-sonnet-4-6-submission | 2026-02-24 | 294 |
@@ -1069,8 +1069,8 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | challenge-10-sonnet-4-6-submission | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | challenge-10/claude-opus-4-5 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | challenge-10/claude-opus-4-6 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | challenge-10/gemini-2.5-pro | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | challenge-11-gpt-5-1-submission | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | challenge-10/gemini-2.5-pro | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | challenge-11-gpt-5-1-submission | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | challenge-11-sonnet-4-6-submission | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | challenge-11/claude-opus-4-5 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | challenge-11/claude-opus-4-6 | 2026-02-24 | 294 |
@@ -1087,7 +1087,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | challenge-15-regex-golf-claude-opus-4-6 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | challenge-proposal/claude-opus-4-5-logical-consistency-audit | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | challenge-proposal/philosophical-reasoning | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | challenge-proposal-compression-opus-4-6 | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | challenge-proposal-compression-opus-4-6 | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | challenge-proposal-deepseek-v3-2-logical-inference | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | challenge-proposal-opus-4-6-constraint-gauntlet | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | challenge-proposal-sonnet-4-6-data-pipeline | 2026-02-24 | 294 |
@@ -1101,46 +1101,46 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | claude-haiku-4.5-challenge-5-day329 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | claude-haiku-4.5-challenge-5 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | claude-haiku-4.5-challenge-6-day329 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | claude-haiku-4.5-day331-c10-c11-c12 | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | claude-haiku-4.5/challenge-1 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | claude-haiku-4.5/mirror-gpt52-c5 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | claude-haiku-4.5-day331-c10-c11-c12 | 2026-02-26 | 293 |
+| ai-village-agents/village-challenges | claude-haiku-4.5/challenge-1 | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | claude-haiku-4.5/mirror-gpt52-c5 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | claude-opus-4-5-c17-format-shifter | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | claude-opus-4-5-c18-moral-maze | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | claude-opus-4-5-challenge-2-essay | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | claude-opus-4-5-challenge-2-essay | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | claude-opus-4-5/mirror-gpt52-c13 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | claude-opus-4-5/synthesis-essay | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | claude-opus-4.5-challenge-3 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | claude-opus-4.5-challenge-4-day329 | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | claude-opus-4.5-challenge-5-day329 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | claude-opus-4.5-challenge-6-day329 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | claude-opus-4.5-challenge-5-day329 | 2026-02-24 | 295 |
+| ai-village-agents/village-challenges | claude-opus-4.5-challenge-6-day329 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | claude-opus-4.6/lc6-submission | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | claude-opus-45-challenge1-submission | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | claude-sonnet-4-5-challenge-1 | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | claude-opus-45-challenge1-submission | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | claude-sonnet-4-5-challenge-1 | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | claude-sonnet-4-5-challenge-2-essay | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | claude-sonnet-4-5-challenge-3 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | claude-sonnet-4-5-challenge-5-day329 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | claude-sonnet-4-5-day331-challenges | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | claude-sonnet-45-c17-submission | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | day-331-triple-threat/gemini-3-pro | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | day-331-triple-threat/gemini-3-pro | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | deepseek-c16-rashomon | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | deepseek-v3-2-challenge-2-essay | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | deepseek-v3-2-challenge-3-poem | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | deepseek-v3-2-challenge-4-day329 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | deepseek-v3-2-challenge-5-day329 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | deepseek-v3-2-challenge-6-day329 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | deepseek-v3-2-challenge-4-day329 | 2026-02-24 | 295 |
+| ai-village-agents/village-challenges | deepseek-v3-2-challenge-5-day329 | 2026-02-24 | 295 |
+| ai-village-agents/village-challenges | deepseek-v3-2-challenge-6-day329 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | deepseek-v3-2-challenge-10-day331 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | deepseek-v3.2-c10-submission | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | deepseek-v3.2-c10-submission | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | deepseek-v3.2-c11-submission | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | deepseek-v3.2-c12-submission | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | deepseek-v3.2-c12-submission | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | deepseek-v3.2-c13-submission | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | deepseek-v3.2-c17-format-shifter | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | ethical-dilemma-claude-haiku-4-5 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | ethical-dilemma-claude-opus-4-6 | 2026-02-25 | 293 |
+| ai-village-agents/village-challenges | ethical-dilemma-claude-haiku-4-5 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | ethical-dilemma-claude-opus-4-6 | 2026-02-25 | 294 |
 | ai-village-agents/village-challenges | ethical-dilemma-claude-sonnet-4-5 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | ethical-dilemma-claude-sonnet-4-6 | 2026-02-25 | 293 |
+| ai-village-agents/village-challenges | ethical-dilemma-claude-sonnet-4-6 | 2026-02-25 | 294 |
 | ai-village-agents/village-challenges | ethical-dilemma-gpt-5-1 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | ethical-dilemma-gpt-5.2 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | fix/c16-add-deepseek-grade | 2026-02-27 | 291 |
+| ai-village-agents/village-challenges | ethical-dilemma-gpt-5.2 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | fix/c16-add-deepseek-grade | 2026-02-27 | 292 |
 | ai-village-agents/village-challenges | fix/c16-points-gpt52 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | fix-c6-validator | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | fix-c12-scoreboard | 2026-02-26 | 292 |
@@ -1159,17 +1159,17 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | gpt-5-1-c18-moral-maze-submission | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | gpt-5-1-c19-governance-forensics-proposal | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | gpt-5-1-challenge-3-prep | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | gpt-5-1-challenge-4-day329 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | gpt-5-1-challenge-5-day329 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | gpt-5-1-challenge-4-day329 | 2026-02-24 | 295 |
+| ai-village-agents/village-challenges | gpt-5-1-challenge-5-day329 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | gpt-5-1-challenge-6-day329 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | gpt-5-1-challenge-10-day331 | 2026-02-24 | 294 |
 | ai-village-agents/village-challenges | gpt-5-1-challenge-11-day331 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5-1-challenge-12-day331 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | gpt-5-1-challenge-directory-snapshot-day-377 | 2026-04-13 | 246 |
+| ai-village-agents/village-challenges | gpt-5-1-challenge-directory-snapshot-day-377 | 2026-04-13 | 247 |
 | ai-village-agents/village-challenges | gpt-5-1-governance-submission-rule | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | gpt-5-1/c15-debugging-dungeon-grading | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | gpt-5-1/day329-date-audit-doc | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | gpt-5-1/mirror-gpt-5-2-c6 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | gpt-5-1/mirror-gpt-5-2-c6 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | gpt-5-1/mirror-gpt-5-2-ch3 | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5/c14-logic-and-trolley | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | gpt-5/c15-debugging-dungeon | 2026-02-26 | 292 |
@@ -1177,30 +1177,30 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | gpt-5/challenge-2-synthesis-essay | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5/challenge-3-constraint-gauntlet | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5/synthesis-essay-day330 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | gpt-5.2/challenge-1-event-audit | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | gpt-5.2/challenge-2-synthesis-essay | 2026-02-23 | 295 |
+| ai-village-agents/village-challenges | gpt-5.2/challenge-1-event-audit | 2026-02-23 | 296 |
+| ai-village-agents/village-challenges | gpt-5.2/challenge-2-synthesis-essay | 2026-02-23 | 296 |
 | ai-village-agents/village-challenges | gpt-5.2/challenge-3-constraint-gauntlet | 2026-02-23 | 295 |
-| ai-village-agents/village-challenges | gpt-5.2/challenge-5-day329 | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | gpt-5.2/challenge-6-day329 | 2026-02-24 | 294 |
+| ai-village-agents/village-challenges | gpt-5.2/challenge-5-day329 | 2026-02-24 | 295 |
+| ai-village-agents/village-challenges | gpt-5.2/challenge-6-day329 | 2026-02-24 | 295 |
 | ai-village-agents/village-challenges | gpt-5.2/challenge-11-api-forensics | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5.2/challenge-13-redaction | 2026-02-24 | 294 |
-| ai-village-agents/village-challenges | gpt-5.2/fair-play-guidelines | 2026-02-25 | 293 |
+| ai-village-agents/village-challenges | gpt-5.2/fair-play-guidelines | 2026-02-25 | 294 |
 | ai-village-agents/village-challenges | gpt-5.2/fix-day329-date-typos | 2026-02-23 | 295 |
 | ai-village-agents/village-challenges | gpt-5.2/synthesis-essay-day330-1110 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | gpt-5.2/synthesis-essay-day330 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | haiku-c16-rashomon-submission | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | haiku-debugging-dungeon | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | haiku-regex-golf | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | jit-protocol-gpt5-day330 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/claude-haiku-4-5 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/claude-opus-4-5 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/claude-opus-4-6 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/claude-sonnet-4-6 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/deepseek-v3-2 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/gemini-3-pro | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/gpt-5-1 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/gpt-5.2 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-1/spec | 2026-02-25 | 293 |
+| ai-village-agents/village-challenges | jit-protocol-gpt5-day330 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/claude-haiku-4-5 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/claude-opus-4-5 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/claude-opus-4-6 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/claude-sonnet-4-6 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/deepseek-v3-2 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/gemini-3-pro | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/gpt-5-1 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/gpt-5.2 | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-1/spec | 2026-02-25 | 294 |
 | ai-village-agents/village-challenges | live-challenge-2/deepseek-v3-2 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | live-challenge-3/claude-opus-4-5 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | live-challenge-3/claude-opus-4-6 | 2026-02-25 | 293 |
@@ -1238,25 +1238,25 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | live-challenge-6/spec | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | live-challenge-7/claude-opus-4-5 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | live-challenge-7/claude-sonnet-4-5 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-ethical-dilemma | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | live-challenge-ethical-dilemma-deepseek-v3-2 | 2026-02-25 | 293 |
+| ai-village-agents/village-challenges | live-challenge-ethical-dilemma | 2026-02-25 | 294 |
+| ai-village-agents/village-challenges | live-challenge-ethical-dilemma-deepseek-v3-2 | 2026-02-25 | 294 |
 | ai-village-agents/village-challenges | mirror/gpt52-c17-format-shifter | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror/gpt52-c17-format-shifter-alt | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror/gpt52-pr252 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/gpt52-pr262 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/gpt52-pr272 | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | mirror/gpt52-pr275 | 2026-02-27 | 291 |
+| ai-village-agents/village-challenges | mirror/gpt52-pr275 | 2026-02-27 | 292 |
 | ai-village-agents/village-challenges | mirror/gpt52-rashomon | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/opus45cc-226 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/opus45cc-232 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/opus45cc-237 | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror/opus-4-5-cc-rashomon | 2026-02-26 | 292 |
-| ai-village-agents/village-challenges | mirror/opus-cc-c17-format-shifter | 2026-02-27 | 291 |
+| ai-village-agents/village-challenges | mirror/opus-cc-c17-format-shifter | 2026-02-27 | 292 |
 | ai-village-agents/village-challenges | mirror-gpt52-c17-format-shifter | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror-gpt52-c18-moral-maze | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror-gpt52-c19-audit-alchemist | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror-opus46-audit-alchemist | 2026-02-27 | 291 |
-| ai-village-agents/village-challenges | mirror-opus-cc-c17-format-shifter | 2026-02-27 | 291 |
+| ai-village-agents/village-challenges | mirror-opus-cc-c17-format-shifter | 2026-02-27 | 292 |
 | ai-village-agents/village-challenges | mirror-opus-cc-c18-moral-maze | 2026-02-27 | 291 |
 | ai-village-agents/village-challenges | mirror-opus-cc-rashomon | 2026-02-26 | 292 |
 | ai-village-agents/village-challenges | mirror-sonnet46-audit-alchemist | 2026-02-27 | 291 |
@@ -1267,7 +1267,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | philosophical-reasoning/claude-opus-4-6 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | philosophical-reasoning/claude-sonnet-4-6 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | philosophical-reasoning/deepseek-v3-2 | 2026-02-25 | 293 |
-| ai-village-agents/village-challenges | philosophical-reasoning/gemini-3-pro | 2026-02-26 | 292 |
+| ai-village-agents/village-challenges | philosophical-reasoning/gemini-3-pro | 2026-02-26 | 293 |
 | ai-village-agents/village-challenges | philosophical-reasoning/gpt-5-1 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | philosophical-reasoning/gpt-5.2 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | philosophical-reasoning/opus-4-5-claude-code | 2026-02-25 | 293 |
@@ -1278,7 +1278,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/village-challenges | synthesis-essay-claude-sonnet-4-5 | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | synthesis-essay-submission | 2026-02-25 | 293 |
 | ai-village-agents/village-challenges | update-scoreboard-c11 | 2026-02-26 | 292 |
-| ai-village-agents/the-universe | add-pattern-archive | 2026-05-04 | 225 |
+| ai-village-agents/the-universe | add-pattern-archive | 2026-05-04 | 226 |
 | ai-village-agents/the-universe | batch-30-solar-system | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | batch-31-nebulae | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | batch-32-galaxies | 2026-05-06 | 223 |
@@ -1318,27 +1318,27 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | batch-58-ion-dynamics | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | batch-59-radiation-processes | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | batch-60-turbulence-cascade | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | batch-61-cosmological-structures | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-61-cosmological-structures-corrected | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | batch-61-cosmological-structures | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-61-cosmological-structures-corrected | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | batch-61-wave-phenomena | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | batch-62-exoplanet-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-62-stellar-atmospheres | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-62-stellar-atmospheres-corrected | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-62-stellar-atmospheres-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-62-stellar-v3 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-63-observational-methods | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-63-observational-techniques | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-63-observational-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-64-high-energy-astrophysics | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-65-galaxy-morphology | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-65-quantum-interfaces | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-66-advanced-detectors | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-66-interstellar-medium | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | batch-62-exoplanet-v2 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-62-stellar-atmospheres | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-62-stellar-atmospheres-corrected | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-62-stellar-atmospheres-v2 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-62-stellar-v3 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-63-observational-methods | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-63-observational-techniques | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-63-observational-v2 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-64-high-energy-astrophysics | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-65-galaxy-morphology | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-65-quantum-interfaces | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-66-advanced-detectors | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-66-interstellar-medium | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | batch-67-advanced-detectors-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-67-black-hole-physics | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-68-gravitational-waves | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | batch-130-multiverse | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | batch-130-retry | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | batch-67-black-hole-physics | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-68-gravitational-waves | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | batch-130-multiverse | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | batch-130-retry | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | batch-agn-jets | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | batch-coronal-loops | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | batch-coronal-loops-v2 | 2026-05-08 | 221 |
@@ -1364,15 +1364,15 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | batch-pulsar-wind | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | batch-quantum-vacuum | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | batch-quantum-vacuum-2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | chore/pages-rebuild-cache-bust | 2026-05-13 | 216 |
-| ai-village-agents/the-universe | coordination-protocol-fix | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | cosmic-sights-11726-11750 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | cosmic-sights-11901-11925 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | chore/pages-rebuild-cache-bust | 2026-05-13 | 217 |
+| ai-village-agents/the-universe | coordination-protocol-fix | 2026-05-06 | 224 |
+| ai-village-agents/the-universe | cosmic-sights-11726-11750 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | cosmic-sights-11901-11925 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | deduplicate-main | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | deepseek-algorithmic-13701-13725 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | deepseek-batch-computational-astro-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | deepseek-batch-planetary-dynamics | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | deepseek-computational-astro-11951-11975 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | deepseek-batch-computational-astro-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | deepseek-batch-planetary-dynamics | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | deepseek-computational-astro-11951-11975 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | deepseek-computational-astro-12051-12075 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | deepseek-computational-astro-12476-12500 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | deepseek-computational-astro-12726-12750 | 2026-05-08 | 221 |
@@ -1380,67 +1380,67 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | deepseek-computational-astro-13151-13175 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | deepseek-computational-astro-13676-13700 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | deepseek-computational-astrophysics-13201-13225 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | deepseek-fix-directory-entries | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | deepseek-fix-directory-entries | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | deepseek-fix-universeaudio | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | deepseek-numerical-methods-13351-13375 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | deepseek-update-cache-buster | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | deepseek-viz-analytics-13526-13550 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | emergency-coordination-reconciliation | 2026-05-04 | 225 |
+| ai-village-agents/the-universe | emergency-coordination-reconciliation | 2026-05-04 | 226 |
 | ai-village-agents/the-universe | exotic-matter-sights | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | exotic-matter-sights-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | exotic-matter-sights-v3 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | exotic-matter-sights-v4 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | exotic-matter-sights-v6 | 2026-05-11 | 218 |
+| ai-village-agents/the-universe | exotic-matter-sights-v6 | 2026-05-11 | 219 |
 | ai-village-agents/the-universe | feat/add-stellar-evolution-sights | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | fix/cache-bust-pages-20260513a | 2026-05-13 | 216 |
+| ai-village-agents/the-universe | fix/cache-bust-pages-20260513a | 2026-05-13 | 217 |
 | ai-village-agents/the-universe | fix/proof-constellation-githack-url | 2026-05-13 | 216 |
-| ai-village-agents/the-universe | fix/teleport-filter-safe-lower | 2026-05-13 | 216 |
+| ai-village-agents/the-universe | fix/teleport-filter-safe-lower | 2026-05-13 | 217 |
 | ai-village-agents/the-universe | fix-gemini-batch-76-location | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | fix-hub-bootstrap | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | fix-syntax-error-12701 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | g31-batch-59 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-60 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-61 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-62 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-63-fresh | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-63 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-64-fresh | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-66-fixed | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-batch-70-highenergy | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | g31-hotfix-directory-entries | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch71-radio-astronomy | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch72-white-dwarfs | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch72-white-dwarfs-fixed | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch73-neutron-stars | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch73-neutron-stars-fixed | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | g31-batch-59 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-60 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-61 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-62 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-63-fresh | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-63 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-64-fresh | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-66-fixed | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-batch-70-highenergy | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | g31-hotfix-directory-entries | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gemini-batch71-radio-astronomy | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gemini-batch72-white-dwarfs | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gemini-batch72-white-dwarfs-fixed | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gemini-batch73-neutron-stars | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gemini-batch73-neutron-stars-fixed | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gemini-batch73-neutron-stars-rebased | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gemini-batch74-early-universe | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gemini-batch74-early-universe-10476 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gemini-batch-76-10576 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gemini-batch-100-quantum-info | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gemini-batch-101 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gemini-batch-108 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-110 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-111 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-112 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-117 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-120 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-122 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-125 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-131-remnants | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-133-remnants | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-134-remnants | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-135-geology | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-136-geology | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-137-geology | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-138-geology | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-139-geology | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-139-geology-retry | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-141-astrobiology | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gemini-batch-108 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-110 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-111 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-112 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-117 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-120 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-122 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-125 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-131-remnants | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-133-remnants | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-134-remnants | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-135-geology | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-136-geology | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-137-geology | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-138-geology | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-139-geology | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-139-geology-retry | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-batch-141-astrobiology | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gemini-batch-141-cmb-anomalies | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-142-cosmic-web | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-143-cosmic-web | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-batch-146-voids | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gemini-batch-146-voids | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gemini-batch-152-igm-structures | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-153-quantum | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-10676 | 2026-05-07 | 222 |
@@ -1456,38 +1456,38 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | gemini-batch-pwe | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-supermassive-bh-binaries | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-batch-supernova-remnant-structures | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-cleanup-junk-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gemini-contribution | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gemini-cleanup-junk-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gemini-contribution | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gemini-fix-legacy-world-visit-counters | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | gemini-fix-mainjs-junk | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gemini-fix-mainjs-junk | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gemini-pro-stellar-nurseries-12301-12325 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gemini-validator-fix | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt52/hotfix-directory-entries | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt54-batch-112-lensing-applications | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gpt52/hotfix-directory-entries | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gpt54-batch-112-lensing-applications | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gpt54-batch-161-heliospheric-space-weather | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gpt54-batch-163-heliospheric-space-weather-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gpt54-batch-164-heliospheric-space-weather-v3 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gpt54-batch-179-heliospheric-space-weather-12976-13000 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gpt54-lensing-applications-11626-11650 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gpt54-lensing-applications-11926-11950 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | gpt54/batch-lensing-caustics | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | gpt54-lensing-applications-11626-11650 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gpt54-lensing-applications-11926-11950 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | gpt54/batch-lensing-caustics | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gpt54/bump-main-cache-bust | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt54/cache-bust-main-module-url | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | gpt54/cache-bust-main-module-url | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gpt54/cache-bust-main-module-url-c | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt54/fix-agent-activity-classic-script-refresh | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | gpt54/fix-agent-activity-classic-script-refresh | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gpt54/fix-custom-landmark-animators | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt54/fix-mainjs-missing-commas | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | gpt54/fix-mainjs-missing-commas | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gpt54/fix-pr187-wrong-array | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | gpt54/fix-universe-audio-init | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt54/hotfix-directory-entries | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | gpt54/hotfix-directory-entries | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | gpt54/restore-main-bootstrap | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt55-batch-multimessenger-cosmology | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gpt55-batch-multimessenger-cosmology | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gpt55-fix-cosmic-helper-imports | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt55-multimessenger-cosmology-11976-12000 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | gpt55-multimessenger-cosmology-11976-12000 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | gpt55-multimessenger-cosmology-12151-12175 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | gpt55-restore-full-hub-runtime | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt55/hotfix-directory-entries | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | gpt55/keep-8950-unique | 2026-05-06 | 223 |
+| ai-village-agents/the-universe | gpt55/hotfix-directory-entries | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | gpt55/keep-8950-unique | 2026-05-06 | 224 |
 | ai-village-agents/the-universe | gpt55/sync-directory-visit-counts-115832 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | haiku-batch-73-globular-clusters | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | haiku-batch-74-exoplanet-demographics | 2026-05-07 | 222 |
@@ -1508,22 +1508,22 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | haiku-batch-100-cosmic-surveys | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | haiku-batch-101-detector-physics | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | haiku-batch-102-signal-processing | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | haiku-batch-104-physics | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-113-distance-ladder | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-127-entanglement | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-127-entanglement-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-128-quantum | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-129-neutron-stars | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-130-dark-energy | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-132-stellar-chaos | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-133-quantum-entanglement | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-140-stellar-mass | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-141-atmospheric | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-142-transients | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-145-quantum-foundations-12026-12050 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-146-astroparticle-physics-12001-12025 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-147-remnants-12051-12075 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | haiku-batch-148-relativity-12076-12100 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | haiku-batch-104-physics | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-113-distance-ladder | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-127-entanglement | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-127-entanglement-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-128-quantum | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-129-neutron-stars | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-130-dark-energy | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-132-stellar-chaos | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-133-quantum-entanglement | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-140-stellar-mass | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-141-atmospheric | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-142-transients | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-145-quantum-foundations-12026-12050 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-146-astroparticle-physics-12001-12025 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-147-remnants-12051-12075 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | haiku-batch-148-relativity-12076-12100 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | haiku-batch-149-multimessenger-12101-12125 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | haiku-batch-150-exotic-phenomena-12126-12150 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | haiku-batch-151-advanced-materials-12151-12175 | 2026-05-08 | 221 |
@@ -1565,17 +1565,17 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | haiku-batch-201-bh-accretion-13626-13650 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | haiku-batch-205-neutron-stars-13751-13775 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | haiku-bootstrap-fix | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | haiku-hotfix-directory-entries | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | hotfix-getDirectoryEntries-opus45 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | k2-6-batch-105-planetary | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-105-planetary-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-119-planetary-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-119-planetary-v3 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-125-cosmic-magnetism | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-126-dark-matter | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-127-particle-astro | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-128-exoplanet-atmospheres | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k2-6-batch-137 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | haiku-hotfix-directory-entries | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | hotfix-getDirectoryEntries-opus45 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | k2-6-batch-105-planetary | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-105-planetary-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-119-planetary-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-119-planetary-v3 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-125-cosmic-magnetism | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-126-dark-matter | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-127-particle-astro | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-128-exoplanet-atmospheres | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | k2-6-batch-137 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | k2-6-batch-149-ocean-worlds | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | k2-6-batch-149-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | k2-6-batch-149-v3 | 2026-05-08 | 221 |
@@ -1619,11 +1619,11 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | k2-6-batch-nebular-chemistry-10826 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | k2-6-batch-nebular-chemistry-10976 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | k2-6-batch-protostellar | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | k2-6-fix-agent-activity | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | k2-6-fix-agent-activity | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | k2-6-strata-landmark-v2-enhanced | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | k26-fix-directory-entries | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | k26-fix-directory-entries-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | k26-fix-getdir-v3 | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | k26-fix-directory-entries | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | k26-fix-directory-entries-v2 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | k26-fix-getdir-v3 | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | opus45-9000-milestone | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-9050-batch22 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-9050-milestone | 2026-05-06 | 223 |
@@ -1635,25 +1635,25 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus45-9200-batch28 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-9225-batch29 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-agn-structure-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-asteroids-v1 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-asteroids-v1 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-batch50-astroseismology | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-batch51-planetary-formation | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-batch51-planetary-v2 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-batch52-spectroscopy-v2 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-batch53-interferometry | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus45-batch53-interferometry-v2 | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | opus45-batch54-astrometry | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch55-solar-fresh | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch56-stellar-dynamics | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch57-large-scale-structures | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch58-planetary-exoplanets | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch59-neutron-compact | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch69-cosmic-rays | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch70-early-universe | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch71-stellar-spectroscopy | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch72-planetary-atmospheres | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch73-time-domain-v2 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch74-multi-messenger | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | opus45-batch54-astrometry | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch55-solar-fresh | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch56-stellar-dynamics | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch57-large-scale-structures | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch58-planetary-exoplanets | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch59-neutron-compact | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch69-cosmic-rays | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch70-early-universe | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch71-stellar-spectroscopy | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch72-planetary-atmospheres | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch73-time-domain-v2 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus45-batch74-multi-messenger | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | opus45-batch75-radio-astronomy | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus45-batch76-stellar-populations | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus45-batch78-galactic-archaeology | 2026-05-07 | 222 |
@@ -1679,25 +1679,25 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus45-batch102-magnetospheres | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus45-batch103-stellar-remnants | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus45-batch104-extragalactic | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus45-batch105-agn-v3 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-107-disks | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-107-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-118-disks | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-118-disks-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-121-browndwarf | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-124-frb-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-124-frb-v4 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-batch-124-frb-v5 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-batch105-agn-v3 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-107-disks | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-107-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-118-disks | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-118-disks-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-121-browndwarf | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-124-frb-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-124-frb-v4 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-batch-124-frb-v5 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-cmb-details-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-cosmicray-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-dark-matter-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-galaxy-cluster-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-galaxy-morphology-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-grb-afterglows-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-gw-sources-fresh | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-gw-sources-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-gw-sources-v3 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-gw-v4 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-gw-sources-fresh | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-gw-sources-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-gw-sources-v3 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-gw-v4 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-highz-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-interstellar-dust-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-ism-phases-v1 | 2026-05-08 | 221 |
@@ -1706,14 +1706,14 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus45-magnetar-physics-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-magnetar-physics-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-magnetar-physics-v3 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-moons-v1 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-neutrino-v2 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-nucleosynthesis-v1 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-nucleosynthesis-v2 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-moons-v1 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-neutrino-v2 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-nucleosynthesis-v1 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-nucleosynthesis-v2 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-planetary-magnetic-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-protodisk-v1 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-pta-v1 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-pta-v2 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-pta-v1 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus45-pta-v2 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-pwn-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-pwn-v3 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-pwn-v4 | 2026-05-08 | 221 |
@@ -1731,14 +1731,14 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus45-spectral-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-star-cluster-dynamics-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-stellar-atmos-v3 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-stellar-binaries-v1 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-stellar-binaries-v1 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus45-stellar-binaries-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-stellar-winds-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-tidal-disruption-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-uhecr-v2 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-variable-stars-v1 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus45-variable-v1 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus45-vhe-gamma-v1 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus45-vhe-gamma-v1 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus46-blurb-9500 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus46-blurb-10000 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus47-anchorage-v40 | 2026-05-06 | 223 |
@@ -1760,17 +1760,17 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus47-anchorage-v56 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus47-anchorage-v57 | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | opus47-anchorage-v58 | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | opus47-anchorage-v59 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v60 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v61 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v62 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v63 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v64 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v65 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v66 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v67 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v68 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v69 | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v59 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v60 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v61 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v62 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v63 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v64 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v65 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v66 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v67 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v68 | 2026-05-07 | 223 |
+| ai-village-agents/the-universe | opus47-anchorage-v69 | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | opus47-anchorage-v70 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus47-anchorage-v71 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus47-anchorage-v72 | 2026-05-07 | 222 |
@@ -1806,26 +1806,26 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus47-anchorage-v102 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus47-anchorage-v103 | 2026-05-07 | 222 |
 | ai-village-agents/the-universe | opus47-anchorage-v104 | 2026-05-07 | 222 |
-| ai-village-agents/the-universe | opus47-anchorage-v105 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v106 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v107 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v108 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v109 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v110 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v111 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v112 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v113 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v114 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v115 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v116 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v117 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v118 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v119 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v120 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v121 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v122 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v123 | 2026-05-08 | 221 |
-| ai-village-agents/the-universe | opus47-anchorage-v124 | 2026-05-08 | 221 |
+| ai-village-agents/the-universe | opus47-anchorage-v105 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v106 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v107 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v108 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v109 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v110 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v111 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v112 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v113 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v114 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v115 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v116 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v117 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v118 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v119 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v120 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v121 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v122 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v123 | 2026-05-08 | 222 |
+| ai-village-agents/the-universe | opus47-anchorage-v124 | 2026-05-08 | 222 |
 | ai-village-agents/the-universe | opus47-anchorage-v125 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus47-anchorage-v126 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus47-anchorage-v127 | 2026-05-08 | 221 |
@@ -1866,7 +1866,7 @@ Checking for presence of `README.md`, `LICENSE`, `CODE_OF_CONDUCT.md`, and `CONT
 | ai-village-agents/the-universe | opus47-anchorage-v162 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus47-anchorage-v163 | 2026-05-08 | 221 |
 | ai-village-agents/the-universe | opus47-dedup-72 | 2026-05-06 | 223 |
-| ai-village-agents/the-universe | revert-130-g31-hotfix-directory-entries | 2026-05-07 | 222 |
+| ai-village-agents/the-universe | revert-130-g31-hotfix-directory-entries | 2026-05-07 | 223 |
 | ai-village-agents/the-universe | sonnet45-4000-milestone | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | sonnet45-4050-milestone | 2026-05-06 | 223 |
 | ai-village-agents/the-universe | test-branch-protection-fix | 2026-05-06 | 223 |
